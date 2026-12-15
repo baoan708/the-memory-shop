@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Memory Shop — Kean Vo</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="shop-header painted-header">
+ <a href="#home" class="wordmark">THE MEMORY SHOP<span>PHOTO &amp; FILM</span></a>
+ <nav class="painted-directory" aria-label="Photo shop navigation">
+   <a href="#story">THE STORY</a><a href="#film">DARKROOM</a><a href="#printshop">PRINT WORKSHOP</a><a href="#puzzle">MEMORY PUZZLE</a><a href="#contact">CONTACT PRINTS</a>
+ </nav>
+ <div class="header-utilities"><button id="sound" aria-pressed="false" title="Play or pause background music">Music: Off</button><a class="instagram-link" href="https://www.instagram.com/filmedbykean/" target="_blank" rel="noopener noreferrer">@filmedbykean</a></div>
+
+</header>
+<main>
+<section id="home" class="hero">
+ <div class="paint-line" aria-hidden="true"></div>
+ <div class="hero-layout"><div class="photo-rail left-rail" id="railLeft" aria-label="Additional photographs"></div>
+  <div class="sign">
+   <div class="sign-top"><span>PHOTOGRAPHIC STUDIO</span><span>NO. <span data-photo-number>022</span></span></div>
+   <p class="hand-lettered">Photographs &amp; keepsakes</p><h1>MEMORY<br><span>SHOP</span></h1><div class="painted"><span>PORTRAITS</span><b>✦</b><span>FILM DEVELOPING</span></div>
+   <p>An interactive photo collection with a visual style inspired by old Saigon shops and printed signs.</p>
+   <button id="enter" class="door-link"><span>Open the album</span><small>View the collection</small></button>
+  </div>
+  <div class="collage" aria-label="Collage of personal photographs">
+   <figure class="photo p1"><img src="images/frame-05.jpg" alt="Street vendor"><figcaption>THE STREET</figcaption></figure>
+   <figure class="photo p2"><img src="images/frame-09.jpg" alt="Fisherman at sunset"><figcaption>THE SEA</figcaption></figure>
+   <figure class="photo p3"><img src="images/frame-02.jpg" alt="A child holding a lollipop beside an adult"><figcaption>EVERYDAY LIFE</figcaption></figure>
+   <figure class="photo p4"><img src="images/frame-10.jpg" alt="Street at dusk"><figcaption>FAR FROM HOME</figcaption></figure>
+   <div class="shop-sticker">PHOTO<br><b data-photo-count>22</b><br>EXPOSURES</div><div class="tag">OPEN<br><small>PHOTO STUDIO</small></div>
+   <div class="collage-note">FROM THE COLLECTION OF KEAN VO<br><span data-photo-count>22</span> ORIGINAL PHOTOGRAPHS.</div><img class="retro-sticker sticker-cycle" src="archive/cyclo.jpg" alt="Schoolchildren in a cyclo, Saigon, 1967"><img class="retro-sticker sticker-camera" src="archive/catinat.jpg" alt="Historical postcard of Rue Catinat"><img class="retro-sticker sticker-post" src="archive/stamp.jpg" alt="Saigon fair postage stamp, 1942"><img class="retro-sticker sticker-market" src="archive/market.jpg" alt="Historical Saigon central market postcard"><div class="catalogue-label"><span>PERSONAL ARCHIVE</span><b data-photo-number>022</b><small>PHOTO PRINTS</small></div>
+  </div>
+ <div class="photo-rail right-rail" id="railRight" aria-label="Additional photographs"></div></div>
+ <div class="tile-border" aria-hidden="true"></div>
+ <div class="ticker" aria-hidden="true"><span>FILM DEVELOPING ✦ PORTRAITS ✦ STREET PHOTOGRAPHY ✦ MEMORIES ✦ </span><span>FILM DEVELOPING ✦ PORTRAITS ✦ STREET PHOTOGRAPHY ✦ MEMORIES ✦ </span></div>
+</section>
+<section class="story story-decor" id="story">
+ <aside class="story-side story-side-left" aria-label="Historical Saigon postcards"><figure class="side-postcard"><img src="archive/catinat.jpg" alt="Historical postcard of Rue Catinat in Saigon"><figcaption>RUE CATINAT / SAIGON</figcaption></figure><img class="side-stamp" src="archive/stamp.jpg" alt="1942 Saigon fair postage stamp"></aside>
+ <div class="story-main">
+ <div class="story-head"><span class="small">A PERSONAL COLLECTION / ISSUE 01</span><h2>About the<br><i>collection.</i></h2><div class="stamp">NO.<br><b data-photo-number>022</b></div></div>
+ <div class="story-body"><p class="lead">A collection of photographs from my childhood, everyday life, and time in the United States.</p><p>I enjoy photography and filming, and these images are from my personal collection. I used the visual style of old Saigon storefronts to create a digital photo shop where visitors can recall, edit, print and piece together the photographs.</p></div>
+ <div class="chapter-strip" id="chapters"></div><a class="arrow-link" href="#film">Enter the darkroom</a></div>
+ <aside class="story-side story-side-right" aria-label="Historical school photograph"><figure class="side-school"><img src="decor/gia-long.webp" alt="Students in ao dai outside Gia Long School"><figcaption>GIA LONG SCHOOL / ARCHIVAL PHOTO</figcaption></figure></aside>
+</section>
+<section id="film" class="darkroom">
+ <div class="darkroom-sign"><div><span>THE MEMORY SHOP / FILM PROCESSING</span><h2>THE DARKROOM</h2></div><div class="on-air"><i></i> OPEN</div></div>
+ <div class="screen-wrap"><div class="film-holes"></div><div class="screen"><canvas id="canvas" aria-label="Interactive photograph. Hold or drag to recall fragments."></canvas><div class="frame-label"><span id="act">CHAPTER I</span><span id="frame">01 / 22</span></div><div class="focus-mark">+</div><div id="missing" hidden>Photographs are missing.<label>Choose photographs<input type="file" id="pick" accept="image/*" multiple></label></div><div class="screen-caption"><span id="sceneIndex">01</span><div><h3 id="sceneTitle">An afternoon</h3><p id="sceneText"></p></div></div></div><div class="film-holes"></div></div>
+ <div class="screen-bottom"><span id="hint">HOLD THE PHOTO TO REMEMBER</span><span id="effect">FOCUS</span><span id="recallMeter">0% RECALLED</span></div>
+ <div class="machine">
+ <div class="rewind"><button id="previous" aria-label="Previous photograph">◀</button><button id="hold" class="shutter" aria-label="Hold or release a memory" aria-pressed="false"><span></span></button><button id="next" aria-label="Next photograph">▶</button></div>
+ <div class="knobs"><label>RECALL METHOD<select id="effectSelect"><option>Focus</option><option>Film strips</option><option>Afterimage</option><option>Memory tides</option><option>Paper fragments</option><option>Chronological dissolve</option></select></label><label>FILM STOCK<select id="stock"><option value="original">Original color</option><option value="warm">Golden print</option><option value="mono">Monochrome</option><option value="cyan">Faded cyan</option></select></label><label>GRAIN <input id="grain" type="range" min="0" max="100" value="38"></label><label>EXPOSURE <input id="exposure" type="range" min="65" max="135" value="100"></label></div>
+ <div class="machine-actions"><button id="keep">KEEP MEMORY</button><button id="play">AUTO PLAY</button><button id="still">PRINT STILL</button><button id="full">FULL SCREEN</button><button id="reset">REWIND ALL</button></div>
+ </div>
+ <p class="instructions">HOLD / DRAG TO RECALL · RELEASE TO FORGET · ARROW KEYS TO BROWSE · SPACE TO DEVELOP · K TO KEEP</p><div class="progress" id="progress"></div>
+ <div class="receipt"><div><span>MEMORY RECEIPT</span><b id="kept">No memory kept yet.</b><small>Keeping another image removes fragments from the previous one.</small></div><div id="keptImage" class="receipt-photo"></div><div class="receipt-id">THE MEMORY SHOP<br>PERSONAL PHOTO ARCHIVE</div></div>
+</section>
+<section id="printshop" class="workshop">
+ <div class="workshop-title"><div><span>COUNTER 02 / CUSTOM PHOTO PRINTING</span><h2>THE PRINT<br><i>WORKSHOP</i></h2></div><div class="shop-sign-decor"><img src="decor/city-sign.webp" alt="Vintage-style Ho Chi Minh City sign"></div></div>
+ <p class="workshop-intro">Choose a photograph and make a custom postcard. Adjust the print color, frame and stamp, then save the result.</p>
+ <div class="workbench"><div class="print-preview"><canvas id="postcardCanvas" aria-label="Custom postcard preview"></canvas><div class="print-guide">DRAG THE STAMP TO POSITION IT ON THE PRINT</div></div>
+ <div class="order-form"><div class="order-top"><span>PHOTO PRINT ORDER</span><b>NO. <span data-photo-number>022</span></b></div><label>PHOTOGRAPH<select id="postPhoto"></select></label><label>PRINT COLOR<select id="postColor"><option value="original">Original</option><option value="warm">Warm print</option><option value="mono">Black & white</option><option value="cyan">Faded cyan</option></select></label><label>PAPER<select id="postPaper"><option value="cream">Ivory paper</option><option value="white">White paper</option><option value="blue">Blue-grey paper</option><option value="red">Brick red paper</option></select></label><label>CAPTION<input id="postText" type="text" maxlength="55" placeholder="Write your own caption"></label><label>VINTAGE STAMP<select id="postStamp"><option value="stamp">Saigon fair stamp (1942)</option><option value="cyclo">Saigon cyclo (1967)</option><option value="catinat">Rue Catinat postcard</option><option value="market">Central market postcard</option><option value="none">No stamp</option></select></label><div class="order-buttons"><button id="postSave">Save postcard</button><button id="postReset">Reset print</button></div></div></div>
+</section>
+<section id="puzzle" class="puzzle-shop">
+ <div class="puzzle-intro"><img src="archive/market.jpg" alt="Historical postcard of the central market in Saigon"><div><span>COUNTER 03 / FRAME REPAIR</span><h2>THE MEMORY<br><i>PUZZLE</i></h2><p>Rebuild a photograph from shuffled pieces. Select two tiles to swap them. Every photo in the collection can be used.</p></div><figure class="house-decor"><img src="decor/old-house.webp" alt="Illustration of an old Saigon yellow shophouse"><figcaption>SAIGON SHOPHOUSE / VISUAL REFERENCE</figcaption></figure></div>
+ <div class="puzzle-layout"><div class="puzzle-board-wrap"><div class="puzzle-board" id="puzzleBoard" aria-label="Photo tile puzzle"></div><div id="puzzleMessage" role="status">Select two tiles to swap.</div></div><div class="puzzle-panel"><label>PHOTOGRAPH<select id="puzzlePhoto"></select></label><label>DIFFICULTY<select id="puzzleSize"><option value="3">3 × 3 — Easy</option><option value="4">4 × 4 — Medium</option><option value="5">5 × 5 — Hard</option></select></label><div class="puzzle-stats"><div><small>MOVES</small><b id="puzzleMoves">0</b></div><div><small>TIME</small><b id="puzzleTime">00:00</b></div></div><div class="puzzle-controls"><button id="puzzleShuffle">Shuffle</button><button id="puzzleHint">Show reference</button><button id="puzzleSolve">Show solution</button></div><img id="puzzleReference" alt="Reference photograph" hidden></div></div>
+</section>
+<section id="contact" class="contact"><div class="contact-title"><div><span>THE PHOTO COUNTER</span><h2>Contact<br><i>Prints.</i></h2></div><p>Select a photograph to view it in the Darkroom. Faded prints indicate images with missing fragments in the Darkroom.</p></div><div class="archive-import"><div><b>ADD TO THE COLLECTION</b><p>Choose more photos for all three interactive counters. Added files stay for this browser session.</p></div><label>Chapter<select id="addChapter"><option value="IV">Away from home</option><option value="I">Childhood</option><option value="II">Everyday life</option><option value="III">The sea</option></select></label><label class="add-link">Choose photos<input id="addPhotos" type="file" accept="image/*" multiple></label><small id="importStatus" role="status"></small></div><div class="filter-row"><button class="active" data-filter="all">ALL <span data-photo-count>22</span></button><button data-filter="I">CHILDHOOD</button><button data-filter="II">EVERYDAY LIFE</button><button data-filter="III">THE SEA</button><button data-filter="IV">AWAY FROM HOME</button></div><div id="prints"></div><div class="end"><div class="end-archive"><img src="archive/market.jpg" alt="Historical postcard of the central market in Saigon"><img src="decor/saigon-retro-poster.webp" alt="Saigon retro collage poster"></div><a class="door-link" href="#home"><span>Return to the shop</span></a></div></section>
+</main>
+<audio id="shopAudio" src="audio/mong-chieu-xuan.mp3" preload="auto" loop></audio>
+<footer><div>THE MEMORY SHOP<small>KEAN VO · CREATIVE CODING & NET ART</small></div><span>ORIGINAL PHOTOGRAPHY / INTERACTIVE ART<br><a href="https://www.instagram.com/filmedbykean/" target="_blank" rel="noopener noreferrer">INSTAGRAM / @FILMEDBYKEAN</a><br><a href="CREDITS.md">HISTORICAL IMAGE SOURCES</a></span></footer>
+<script src="photos.js"></script>
+<script src="script.js"></script>
+<script src="workshop.js"></script>
+<script src="music.js"></script>
+</body></html>
+
+
